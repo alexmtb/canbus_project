@@ -1,0 +1,98 @@
+{
+  "61440": {
+    "name_ru": "ERC1 — электронный контроллер ретардера 1",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=926"
+  },
+  "61441": {
+    "name_ru": "EBC1 — электронный контроллер тормозов 1",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=927"
+  },
+  "61442": {
+    "name_ru": "ETC1 — электронный контроллер трансмиссии 1",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=927"
+  },
+  "61445": {
+    "name_ru": "ETC2 — электронный контроллер трансмиссии 2",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=929"
+  },
+  "61446": {
+    "name_ru": "EAC1 — электронный контроллер ведущего моста 1",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=929"
+  },
+  "61449": {
+    "name_ru": "VDC2 — динамическая стабилизация 2",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=930"
+  },
+  "65254": {
+    "name_ru": "TD — время и дата",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1201"
+  },
+  "65256": {
+    "name_ru": "VDS — направление и навигационная скорость",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1117"
+  },
+  "65258": {
+    "name_ru": "VW — нагрузка на ось, масса прицепа и груза",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1117"
+  },
+  "65267": {
+    "name_ru": "VP — широта и долгота",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1122"
+  },
+  "1024": {
+    "name_ru": "XBR — внешний запрос торможения",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=839"
+  },
+  "64964": {
+    "name_ru": "EBC5 — электронный контроллер тормозов 5",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1044"
+  },
+  "65114": {
+    "name_ru": "ASC2 — управление пневмоподвеской 2",
+    "url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1070"
+  },
+  "65215": {
+    "name_ru": "EBC2 — скорости колёс",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6719239/pdf/#page=17"
+  },
+  "65247": {
+    "name_ru": "EEC3 — электронное управление двигателем 3",
+    "url": "https://www.eaton.com/content/dam/eaton-cummins/products/procision/eaton-cummins-procision-transmission-installation-guide-trig0990-en-us.pdf#page=70"
+  },
+  "65218": {
+    "name_ru": "ERC2 — электронный контроллер ретардера 2",
+    "url": "https://d1.amobbs.com/bbs_upload782111/files_23/ourdev_515237.pdf#page=606"
+  },
+  "65226": {
+    "name_ru": "DM1 — активные диагностические коды",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  },
+  "59904": {
+    "name_ru": "Request — запрос PGN",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  },
+  "60160": {
+    "name_ru": "TP.DT — передача данных транспортного протокола",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  },
+  "60416": {
+    "name_ru": "TP.CM — управление транспортным соединением",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  },
+  "65134": {
+    "name_ru": "HRW — скорости отдельных колёс высокого разрешения",
+    "url": "https://www.macktrucks.com/media/files/body-builder/2024/mack-sec-3-final.pdf#page=101"
+  },
+  "65270": {
+    "name_ru": "IC1 — параметры впуска и выпуска",
+    "url": "https://www.macktrucks.com/media/files/body-builder/2024/mack-sec-3-final.pdf#page=101"
+  },
+  "65263": {
+    "name_ru": "EFL/P1 — уровни и давления рабочих жидкостей двигателя",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  },
+  "65279": {
+    "name_ru": "WFI — индикатор воды в топливе",
+    "url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "fms_document": "fms document_v_04_vers.13.10.2017.pdf",
+  "fms_revision": "04 / 13.10.2017",
+  "overview_pages": [
+    59,
+    60
+  ],
+  "pgn_reference_scope": "entire source ASC",
+  "pgn_reference_frame_count": 32318343,
+  "pgn_reference_rows": 136,
+  "notes": [
+    "PGN is a message group; SPN is an individual signal.",
+    "Presence of PGN in the log does not prove availability of each SPN.",
+    "Unknown PGNs are left unmapped; bus-only definitions are not silently applied to this truck."
+  ]
+}

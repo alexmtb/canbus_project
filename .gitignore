@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.pyc
+tmp/
+output/
+/my_scania_r440_log_all_files.asc
+/my_scania_r440_log_all_files.rar
+/IMG_8743.jpg
+/IMG_8746.jpg
+/IMG_8747.jpg

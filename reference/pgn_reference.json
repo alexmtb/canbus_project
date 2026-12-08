@@ -1,0 +1,2644 @@
+[
+  {
+    "pgn": 61442,
+    "pgn_hex": "0x0F002",
+    "name_ru": "ETC1 — электронный контроллер трансмиссии 1",
+    "frames_full_log": 2345700,
+    "share_pct": 7.258107261254081,
+    "can_ids": [
+      "0CF00203"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=927",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61444,
+    "pgn_hex": "0x0F004",
+    "name_ru": "Электронное управление двигателем 1",
+    "frames_full_log": 1173422,
+    "share_pct": 3.630823523347097,
+    "can_ids": [
+      "0CF00400"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=11",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "190, 513",
+    "fms_definition_pages": "11"
+  },
+  {
+    "pgn": 65329,
+    "pgn_hex": "0x0FF31",
+    "name_ru": null,
+    "frames_full_log": 1173383,
+    "share_pct": 3.630702848843457,
+    "can_ids": [
+      "0CFF3127"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65396,
+    "pgn_hex": "0x0FF74",
+    "name_ru": null,
+    "frames_full_log": 1173383,
+    "share_pct": 3.630702848843457,
+    "can_ids": [
+      "0CFF7427"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65134,
+    "pgn_hex": "0x0FE6E",
+    "name_ru": "HRW — скорости отдельных колёс высокого разрешения",
+    "frames_full_log": 1172911,
+    "share_pct": 3.629242377927606,
+    "can_ids": [
+      "08FE6E0B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://www.macktrucks.com/media/files/body-builder/2024/mack-sec-3-final.pdf#page=101",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61449,
+    "pgn_hex": "0x0F009",
+    "name_ru": "VDC2 — динамическая стабилизация 2",
+    "frames_full_log": 1172910,
+    "share_pct": 3.629239283709564,
+    "can_ids": [
+      "14F0090B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=930",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only",
+    "fms_spns": "1807",
+    "fms_definition_pages": "53"
+  },
+  {
+    "pgn": 65317,
+    "pgn_hex": "0x0FF25",
+    "name_ru": null,
+    "frames_full_log": 1172850,
+    "share_pct": 3.6290536306270407,
+    "can_ids": [
+      "0CFF255A"
+    ],
+    "source_addresses": [
+      90
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65345,
+    "pgn_hex": "0x0FF41",
+    "name_ru": null,
+    "frames_full_log": 1172850,
+    "share_pct": 3.6290536306270407,
+    "can_ids": [
+      "0CFF415A"
+    ],
+    "source_addresses": [
+      90
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65391,
+    "pgn_hex": "0x0FF6F",
+    "name_ru": null,
+    "frames_full_log": 1172850,
+    "share_pct": 3.6290536306270407,
+    "can_ids": [
+      "0CFF6F5A"
+    ],
+    "source_addresses": [
+      90
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65132,
+    "pgn_hex": "0x0FE6C",
+    "name_ru": "Тахограф",
+    "frames_full_log": 1172767,
+    "share_pct": 3.6287968105295496,
+    "can_ids": [
+      "0CFE6CEE"
+    ],
+    "source_addresses": [
+      238
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=17",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1624",
+    "fms_definition_pages": "17"
+  },
+  {
+    "pgn": 65463,
+    "pgn_hex": "0x0FFB7",
+    "name_ru": null,
+    "frames_full_log": 704635,
+    "share_pct": 2.1802943300651276,
+    "can_ids": [
+      "18FFB727",
+      "18FFB7E6",
+      "18FFB7EC"
+    ],
+    "source_addresses": [
+      39,
+      230,
+      236
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130864,
+    "pgn_hex": "0x1FF30",
+    "name_ru": null,
+    "frames_full_log": 471265,
+    "share_pct": 1.4581966655901881,
+    "can_ids": [
+      "0DFF30E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130927,
+    "pgn_hex": "0x1FF6F",
+    "name_ru": null,
+    "frames_full_log": 470073,
+    "share_pct": 1.4545083576840558,
+    "can_ids": [
+      "19FF6F1E",
+      "19FF6FE6"
+    ],
+    "source_addresses": [
+      30,
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61443,
+    "pgn_hex": "0x0F003",
+    "name_ru": "Электронное управление двигателем 2",
+    "frames_full_log": 469368,
+    "share_pct": 1.4523269339644054,
+    "can_ids": [
+      "0CF00300"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=37",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only, truck_only",
+    "fms_spns": "91, 92",
+    "fms_definition_pages": "37, 45"
+  },
+  {
+    "pgn": 65258,
+    "pgn_hex": "0x0FEEA",
+    "name_ru": "VW — нагрузка на ось, масса прицепа и груза",
+    "frames_full_log": 469357,
+    "share_pct": 1.4522928975659426,
+    "can_ids": [
+      "18FEEA17",
+      "18FEEA2F"
+    ],
+    "source_addresses": [
+      23,
+      47
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1117",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_only",
+    "fms_spns": "582, 928",
+    "fms_definition_pages": "38"
+  },
+  {
+    "pgn": 65436,
+    "pgn_hex": "0x0FF9C",
+    "name_ru": null,
+    "frames_full_log": 469354,
+    "share_pct": 1.4522836149118166,
+    "can_ids": [
+      "0CFF9C11"
+    ],
+    "source_addresses": [
+      17
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 53248,
+    "pgn_hex": "0x0D000",
+    "name_ru": null,
+    "frames_full_log": 469344,
+    "share_pct": 1.452252672731396,
+    "can_ids": [
+      "18D0FF17"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65430,
+    "pgn_hex": "0x0FF96",
+    "name_ru": null,
+    "frames_full_log": 469317,
+    "share_pct": 1.4521691288442604,
+    "can_ids": [
+      "18FF9617",
+      "18FF961E"
+    ],
+    "source_addresses": [
+      23,
+      30
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 58624,
+    "pgn_hex": "0x0E500",
+    "name_ru": null,
+    "frames_full_log": 468988,
+    "share_pct": 1.4511511311084235,
+    "can_ids": [
+      "18E520C8",
+      "18E5FF27"
+    ],
+    "source_addresses": [
+      39,
+      200
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130958,
+    "pgn_hex": "0x1FF8E",
+    "name_ru": null,
+    "frames_full_log": 235692,
+    "share_pct": 0.7292824387685966,
+    "can_ids": [
+      "19FF8EE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65466,
+    "pgn_hex": "0x0FFBA",
+    "name_ru": null,
+    "frames_full_log": 235668,
+    "share_pct": 0.7292081775355872,
+    "can_ids": [
+      "18FFBAE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130956,
+    "pgn_hex": "0x1FF8C",
+    "name_ru": null,
+    "frames_full_log": 235668,
+    "share_pct": 0.7292081775355872,
+    "can_ids": [
+      "19FF8CE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65532,
+    "pgn_hex": "0x0FFFC",
+    "name_ru": null,
+    "frames_full_log": 235572,
+    "share_pct": 0.7289111326035497,
+    "can_ids": [
+      "0CFFFCE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130906,
+    "pgn_hex": "0x1FF5A",
+    "name_ru": null,
+    "frames_full_log": 235572,
+    "share_pct": 0.7289111326035497,
+    "can_ids": [
+      "19FF5AE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65531,
+    "pgn_hex": "0x0FFFB",
+    "name_ru": null,
+    "frames_full_log": 235554,
+    "share_pct": 0.7288554366787926,
+    "can_ids": [
+      "18FFFBE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130899,
+    "pgn_hex": "0x1FF53",
+    "name_ru": null,
+    "frames_full_log": 235554,
+    "share_pct": 0.7288554366787926,
+    "can_ids": [
+      "19FF53E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130946,
+    "pgn_hex": "0x1FF82",
+    "name_ru": null,
+    "frames_full_log": 235554,
+    "share_pct": 0.7288554366787926,
+    "can_ids": [
+      "19FF82E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130880,
+    "pgn_hex": "0x1FF40",
+    "name_ru": null,
+    "frames_full_log": 235548,
+    "share_pct": 0.7288368713705402,
+    "can_ids": [
+      "0DFF40E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65359,
+    "pgn_hex": "0x0FF4F",
+    "name_ru": null,
+    "frames_full_log": 235548,
+    "share_pct": 0.7288368713705402,
+    "can_ids": [
+      "18FF4FE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130907,
+    "pgn_hex": "0x1FF5B",
+    "name_ru": null,
+    "frames_full_log": 235548,
+    "share_pct": 0.7288368713705402,
+    "can_ids": [
+      "19FF5BE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65516,
+    "pgn_hex": "0x0FFEC",
+    "name_ru": null,
+    "frames_full_log": 235499,
+    "share_pct": 0.7286852546864795,
+    "can_ids": [
+      "18FFECE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130926,
+    "pgn_hex": "0x1FF6E",
+    "name_ru": null,
+    "frames_full_log": 235499,
+    "share_pct": 0.7286852546864795,
+    "can_ids": [
+      "19FF6EE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65102,
+    "pgn_hex": "0x0FE4E",
+    "name_ru": "Двери и рампа автобуса",
+    "frames_full_log": 235429,
+    "share_pct": 0.7284686594235354,
+    "can_ids": [
+      "18FE4EE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "fms_bus_only",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=46",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only",
+    "fms_spns": "1820, 1821, 3411",
+    "fms_definition_pages": "46"
+  },
+  {
+    "pgn": 130959,
+    "pgn_hex": "0x1FF8F",
+    "name_ru": null,
+    "frames_full_log": 235349,
+    "share_pct": 0.7282211219801709,
+    "can_ids": [
+      "19FF8FE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65461,
+    "pgn_hex": "0x0FFB5",
+    "name_ru": null,
+    "frames_full_log": 235337,
+    "share_pct": 0.7281839913636662,
+    "can_ids": [
+      "18FFB5E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65486,
+    "pgn_hex": "0x0FFCE",
+    "name_ru": null,
+    "frames_full_log": 235337,
+    "share_pct": 0.7281839913636662,
+    "can_ids": [
+      "18FFCEE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130957,
+    "pgn_hex": "0x1FF8D",
+    "name_ru": null,
+    "frames_full_log": 235089,
+    "share_pct": 0.7274166252892359,
+    "can_ids": [
+      "19FF8DE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65113,
+    "pgn_hex": "0x0FE59",
+    "name_ru": null,
+    "frames_full_log": 234716,
+    "share_pct": 0.7262624819595485,
+    "can_ids": [
+      "18FE592F"
+    ],
+    "source_addresses": [
+      47
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65114,
+    "pgn_hex": "0x0FE5A",
+    "name_ru": "ASC2 — управление пневмоподвеской 2",
+    "frames_full_log": 234715,
+    "share_pct": 0.7262593877415064,
+    "can_ids": [
+      "0CFE5A2F"
+    ],
+    "source_addresses": [
+      47
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1070",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65404,
+    "pgn_hex": "0x0FF7C",
+    "name_ru": null,
+    "frames_full_log": 234686,
+    "share_pct": 0.7261696554182867,
+    "can_ids": [
+      "18FF7C00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 53760,
+    "pgn_hex": "0x0D200",
+    "name_ru": null,
+    "frames_full_log": 234685,
+    "share_pct": 0.7261665612002447,
+    "can_ids": [
+      "0CD2FF47"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130931,
+    "pgn_hex": "0x1FF73",
+    "name_ru": null,
+    "frames_full_log": 234685,
+    "share_pct": 0.7261665612002447,
+    "can_ids": [
+      "19FF7347"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61440,
+    "pgn_hex": "0x0F000",
+    "name_ru": "ERC1 — электронный контроллер ретардера 1",
+    "frames_full_log": 234684,
+    "share_pct": 0.7261634669822027,
+    "can_ids": [
+      "18F00029"
+    ],
+    "source_addresses": [
+      41
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=926",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "1716, 520, 900",
+    "fms_definition_pages": "34"
+  },
+  {
+    "pgn": 65266,
+    "pgn_hex": "0x0FEF2",
+    "name_ru": "Часовой расход и топливная экономичность",
+    "frames_full_log": 234684,
+    "share_pct": 0.7261634669822027,
+    "can_ids": [
+      "18FEF200"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=22",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "183, 184",
+    "fms_definition_pages": "22"
+  },
+  {
+    "pgn": 65422,
+    "pgn_hex": "0x0FF8E",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "10FF8E11"
+    ],
+    "source_addresses": [
+      17
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65265,
+    "pgn_hex": "0x0FEF1",
+    "name_ru": "Круиз-контроль и скорость по колёсам",
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "18FEF127"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=35",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only, truck_only",
+    "fms_spns": "527, 595, 597, 598, 70, 84, 976",
+    "fms_definition_pages": "35, 43"
+  },
+  {
+    "pgn": 65410,
+    "pgn_hex": "0x0FF82",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "18FF8227"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65485,
+    "pgn_hex": "0x0FFCD",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "18FFCD27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130905,
+    "pgn_hex": "0x1FF59",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "19FF5927"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130923,
+    "pgn_hex": "0x1FF6B",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "19FF6B27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130924,
+    "pgn_hex": "0x1FF6C",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "19FF6C27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130952,
+    "pgn_hex": "0x1FF88",
+    "name_ru": null,
+    "frames_full_log": 234677,
+    "share_pct": 0.7261418074559083,
+    "can_ids": [
+      "19FF8827"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65439,
+    "pgn_hex": "0x0FF9F",
+    "name_ru": null,
+    "frames_full_log": 234676,
+    "share_pct": 0.7261387132378662,
+    "can_ids": [
+      "18FF9F27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130904,
+    "pgn_hex": "0x1FF58",
+    "name_ru": null,
+    "frames_full_log": 234676,
+    "share_pct": 0.7261387132378662,
+    "can_ids": [
+      "19FF5827"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130953,
+    "pgn_hex": "0x1FF89",
+    "name_ru": null,
+    "frames_full_log": 234676,
+    "share_pct": 0.7261387132378662,
+    "can_ids": [
+      "19FF8927"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130954,
+    "pgn_hex": "0x1FF8A",
+    "name_ru": null,
+    "frames_full_log": 234676,
+    "share_pct": 0.7261387132378662,
+    "can_ids": [
+      "19FF8A27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130955,
+    "pgn_hex": "0x1FF8B",
+    "name_ru": null,
+    "frames_full_log": 234676,
+    "share_pct": 0.7261387132378662,
+    "can_ids": [
+      "19FF8B27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 64964,
+    "pgn_hex": "0x0FDC4",
+    "name_ru": "EBC5 — электронный контроллер тормозов 5",
+    "frames_full_log": 234660,
+    "share_pct": 0.7260892057491932,
+    "can_ids": [
+      "18FDC40B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1044",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65464,
+    "pgn_hex": "0x0FFB8",
+    "name_ru": null,
+    "frames_full_log": 234645,
+    "share_pct": 0.7260427924785624,
+    "can_ids": [
+      "18FFB81E"
+    ],
+    "source_addresses": [
+      30
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65302,
+    "pgn_hex": "0x0FF16",
+    "name_ru": null,
+    "frames_full_log": 234635,
+    "share_pct": 0.7260118502981419,
+    "can_ids": [
+      "18FF1619"
+    ],
+    "source_addresses": [
+      25
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65469,
+    "pgn_hex": "0x0FFBD",
+    "name_ru": null,
+    "frames_full_log": 234610,
+    "share_pct": 0.7259344948470904,
+    "can_ids": [
+      "18FFBDEC"
+    ],
+    "source_addresses": [
+      236
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65103,
+    "pgn_hex": "0x0FE4F",
+    "name_ru": null,
+    "frames_full_log": 234583,
+    "share_pct": 0.7258509509599549,
+    "can_ids": [
+      "18FE4F0B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65215,
+    "pgn_hex": "0x0FEBF",
+    "name_ru": "EBC2 — скорости колёс",
+    "frames_full_log": 234583,
+    "share_pct": 0.7258509509599549,
+    "can_ids": [
+      "18FEBF0B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6719239/pdf/#page=17",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65344,
+    "pgn_hex": "0x0FF40",
+    "name_ru": null,
+    "frames_full_log": 234583,
+    "share_pct": 0.7258509509599549,
+    "can_ids": [
+      "18FF400B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61441,
+    "pgn_hex": "0x0F001",
+    "name_ru": "EBC1 — электронный контроллер тормозов 1",
+    "frames_full_log": 234582,
+    "share_pct": 0.7258478567419128,
+    "can_ids": [
+      "18F0010B"
+    ],
+    "source_addresses": [
+      11
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=927",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "521",
+    "fms_definition_pages": "30"
+  },
+  {
+    "pgn": 65098,
+    "pgn_hex": "0x0FE4A",
+    "name_ru": null,
+    "frames_full_log": 234571,
+    "share_pct": 0.7258138203434502,
+    "can_ids": [
+      "18FE4A03"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65517,
+    "pgn_hex": "0x0FFED",
+    "name_ru": null,
+    "frames_full_log": 234571,
+    "share_pct": 0.7258138203434502,
+    "can_ids": [
+      "18FFED03"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61445,
+    "pgn_hex": "0x0F005",
+    "name_ru": "ETC2 — электронный контроллер трансмиссии 2",
+    "frames_full_log": 234570,
+    "share_pct": 0.7258107261254081,
+    "can_ids": [
+      "18F00503"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=929",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only",
+    "fms_spns": "523, 524",
+    "fms_definition_pages": "49, 50"
+  },
+  {
+    "pgn": 65390,
+    "pgn_hex": "0x0FF6E",
+    "name_ru": null,
+    "frames_full_log": 234570,
+    "share_pct": 0.7258107261254081,
+    "can_ids": [
+      "18FF6E03"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65483,
+    "pgn_hex": "0x0FFCB",
+    "name_ru": null,
+    "frames_full_log": 234570,
+    "share_pct": 0.7258107261254081,
+    "can_ids": [
+      "18FFCB5A"
+    ],
+    "source_addresses": [
+      90
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65220,
+    "pgn_hex": "0x0FEC4",
+    "name_ru": null,
+    "frames_full_log": 234312,
+    "share_pct": 0.7250124178705573,
+    "can_ids": [
+      "18FEC4C8"
+    ],
+    "source_addresses": [
+      200
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65222,
+    "pgn_hex": "0x0FEC6",
+    "name_ru": null,
+    "frames_full_log": 234311,
+    "share_pct": 0.7250093236525152,
+    "can_ids": [
+      "18FEC6C8"
+    ],
+    "source_addresses": [
+      200
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65226,
+    "pgn_hex": "0x0FECA",
+    "name_ru": "DM1 — активные диагностические коды",
+    "frames_full_log": 187679,
+    "share_pct": 0.5807197479152938,
+    "can_ids": [
+      "18FECA00",
+      "18FECA03",
+      "18FECA0B",
+      "18FECA10",
+      "18FECA27",
+      "18FECA2F",
+      "18FECA30",
+      "18FECA47"
+    ],
+    "source_addresses": [
+      0,
+      3,
+      11,
+      16,
+      39,
+      47,
+      48,
+      71
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65379,
+    "pgn_hex": "0x0FF63",
+    "name_ru": null,
+    "frames_full_log": 117440,
+    "share_pct": 0.36338496685922295,
+    "can_ids": [
+      "0CFF6327"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130851,
+    "pgn_hex": "0x1FF23",
+    "name_ru": null,
+    "frames_full_log": 117339,
+    "share_pct": 0.36307245083697515,
+    "can_ids": [
+      "19FF2327"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130862,
+    "pgn_hex": "0x1FF2E",
+    "name_ru": null,
+    "frames_full_log": 117339,
+    "share_pct": 0.36307245083697515,
+    "can_ids": [
+      "19FF2E27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65118,
+    "pgn_hex": "0x0FE5E",
+    "name_ru": null,
+    "frames_full_log": 117295,
+    "share_pct": 0.36293630524312465,
+    "can_ids": [
+      "18FE5EA8",
+      "18FE5EB0",
+      "18FE5EB8",
+      "18FE5EC0",
+      "18FE5EC8"
+    ],
+    "source_addresses": [
+      168,
+      176,
+      184,
+      192,
+      200
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65519,
+    "pgn_hex": "0x0FFEF",
+    "name_ru": null,
+    "frames_full_log": 117285,
+    "share_pct": 0.36290536306270404,
+    "can_ids": [
+      "18FFEF03"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 1024,
+    "pgn_hex": "0x00400",
+    "name_ru": "XBR — внешний запрос торможения",
+    "frames_full_log": 117271,
+    "share_pct": 0.36286204401011524,
+    "can_ids": [
+      "0C040BE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=839",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65424,
+    "pgn_hex": "0x0FF90",
+    "name_ru": null,
+    "frames_full_log": 94155,
+    "share_pct": 0.29133609974991603,
+    "can_ids": [
+      "18FF90E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65247,
+    "pgn_hex": "0x0FEDF",
+    "name_ru": "EEC3 — электронное управление двигателем 3",
+    "frames_full_log": 93874,
+    "share_pct": 0.29046662448009786,
+    "can_ids": [
+      "18FEDF00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://www.eaton.com/content/dam/eaton-cummins/products/procision/eaton-cummins-procision-transmission-installation-guide-trig0990-en-us.pdf#page=70",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 60160,
+    "pgn_hex": "0x0EB00",
+    "name_ru": "TP.DT — передача данных транспортного протокола",
+    "frames_full_log": 61012,
+    "share_pct": 0.18878443118200708,
+    "can_ids": [
+      "18EBFF00",
+      "18EBFF27",
+      "18EBFFEE"
+    ],
+    "source_addresses": [
+      0,
+      39,
+      238
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65301,
+    "pgn_hex": "0x0FF15",
+    "name_ru": null,
+    "frames_full_log": 47178,
+    "share_pct": 0.14597901878818478,
+    "can_ids": [
+      "18FF15E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130870,
+    "pgn_hex": "0x1FF36",
+    "name_ru": null,
+    "frames_full_log": 47095,
+    "share_pct": 0.145722198690694,
+    "can_ids": [
+      "19FF36E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65263,
+    "pgn_hex": "0x0FEEF",
+    "name_ru": "EFL/P1 — уровни и давления рабочих жидкостей двигателя",
+    "frames_full_log": 46937,
+    "share_pct": 0.14523331224004893,
+    "can_ids": [
+      "18FEEF00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65270,
+    "pgn_hex": "0x0FEF6",
+    "name_ru": "IC1 — параметры впуска и выпуска",
+    "frames_full_log": 46937,
+    "share_pct": 0.14523331224004893,
+    "can_ids": [
+      "18FEF600"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://www.macktrucks.com/media/files/body-builder/2024/mack-sec-3-final.pdf#page=101",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130898,
+    "pgn_hex": "0x1FF52",
+    "name_ru": null,
+    "frames_full_log": 46937,
+    "share_pct": 0.14523331224004893,
+    "can_ids": [
+      "19FF5247"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 44544,
+    "pgn_hex": "0x0AE00",
+    "name_ru": null,
+    "frames_full_log": 46936,
+    "share_pct": 0.1452302180220069,
+    "can_ids": [
+      "18AE3317"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 61446,
+    "pgn_hex": "0x0F006",
+    "name_ru": "EAC1 — электронный контроллер ведущего моста 1",
+    "frames_full_log": 46936,
+    "share_pct": 0.1452302180220069,
+    "can_ids": [
+      "18F00627"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=929",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65269,
+    "pgn_hex": "0x0FEF5",
+    "name_ru": "Параметры окружающей среды",
+    "frames_full_log": 46936,
+    "share_pct": 0.1452302180220069,
+    "can_ids": [
+      "18FEF517",
+      "18FEF527"
+    ],
+    "source_addresses": [
+      23,
+      39
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=20",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "171",
+    "fms_definition_pages": "20"
+  },
+  {
+    "pgn": 65254,
+    "pgn_hex": "0x0FEE6",
+    "name_ru": "TD — время и дата",
+    "frames_full_log": 46923,
+    "share_pct": 0.14518999318746015,
+    "can_ids": [
+      "18FEE617",
+      "18FEE6EE"
+    ],
+    "source_addresses": [
+      23,
+      238
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1201",
+    "found_in_fms_overview": true,
+    "fms_scope": "bus_only",
+    "fms_spns": "959, 960, 961, 962, 963, 964",
+    "fms_definition_pages": "48"
+  },
+  {
+    "pgn": 65376,
+    "pgn_hex": "0x0FF60",
+    "name_ru": null,
+    "frames_full_log": 28175,
+    "share_pct": 0.0871795933349677,
+    "can_ids": [
+      "18FF6000",
+      "18FF6003",
+      "18FF6017",
+      "18FF601E",
+      "18FF6027",
+      "18FF60E6"
+    ],
+    "source_addresses": [
+      0,
+      3,
+      23,
+      30,
+      39,
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65347,
+    "pgn_hex": "0x0FF43",
+    "name_ru": null,
+    "frames_full_log": 28166,
+    "share_pct": 0.08715174537258918,
+    "can_ids": [
+      "18FF430B",
+      "18FF4327"
+    ],
+    "source_addresses": [
+      11,
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65457,
+    "pgn_hex": "0x0FFB1",
+    "name_ru": null,
+    "frames_full_log": 23786,
+    "share_pct": 0.0735990703483777,
+    "can_ids": [
+      "18FFB11E"
+    ],
+    "source_addresses": [
+      30
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130865,
+    "pgn_hex": "0x1FF31",
+    "name_ru": null,
+    "frames_full_log": 23550,
+    "share_pct": 0.07286883489045215,
+    "can_ids": [
+      "19FF31E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65530,
+    "pgn_hex": "0x0FFFA",
+    "name_ru": null,
+    "frames_full_log": 23540,
+    "share_pct": 0.07283789271003158,
+    "can_ids": [
+      "18FFFAE6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65493,
+    "pgn_hex": "0x0FFD5",
+    "name_ru": null,
+    "frames_full_log": 23472,
+    "share_pct": 0.07262748588317167,
+    "can_ids": [
+      "18FFD517"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 64777,
+    "pgn_hex": "0x0FD09",
+    "name_ru": "Накопительный расход топлива высокого разрешения",
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "18FD0900"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=24",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "5054",
+    "fms_definition_pages": "24"
+  },
+  {
+    "pgn": 65256,
+    "pgn_hex": "0x0FEE8",
+    "name_ru": "VDS — направление и навигационная скорость",
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "18FEE84A"
+    ],
+    "source_addresses": [
+      74
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1117",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65262,
+    "pgn_hex": "0x0FEEE",
+    "name_ru": "Температуры двигателя",
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "18FEEE00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=19",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "110",
+    "fms_definition_pages": "19"
+  },
+  {
+    "pgn": 65267,
+    "pgn_hex": "0x0FEF3",
+    "name_ru": "VP — широта и долгота",
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "18FEF34A"
+    ],
+    "source_addresses": [
+      74
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://forge.codesys.com/forge/talk/CODESYS-V2/thread/e3add933b3/dbf2/attachment/SAEJ1939_71.pdf#page=1122",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65462,
+    "pgn_hex": "0x0FFB6",
+    "name_ru": null,
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "18FFB647"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130879,
+    "pgn_hex": "0x1FF3F",
+    "name_ru": null,
+    "frames_full_log": 23469,
+    "share_pct": 0.0726182032290455,
+    "can_ids": [
+      "19FF3F4A"
+    ],
+    "source_addresses": [
+      74
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65282,
+    "pgn_hex": "0x0FF02",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "0CFF0217"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 64893,
+    "pgn_hex": "0x0FD7D",
+    "name_ru": "Контрольные индикаторы FMS",
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FD7D17"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=26",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": null,
+    "fms_definition_pages": "26"
+  },
+  {
+    "pgn": 65253,
+    "pgn_hex": "0x0FEE5",
+    "name_ru": "Наработка двигателя",
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FEE500"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=12",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "247",
+    "fms_definition_pages": "12"
+  },
+  {
+    "pgn": 65257,
+    "pgn_hex": "0x0FEE9",
+    "name_ru": "Накопительный расход топлива",
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FEE900"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=9",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "250",
+    "fms_definition_pages": "9"
+  },
+  {
+    "pgn": 65276,
+    "pgn_hex": "0x0FEFC",
+    "name_ru": "Уровни жидкостей",
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FEFC47"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=10",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "38, 96",
+    "fms_definition_pages": "10"
+  },
+  {
+    "pgn": 65337,
+    "pgn_hex": "0x0FF39",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF3947"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65375,
+    "pgn_hex": "0x0FF5F",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF5F00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65386,
+    "pgn_hex": "0x0FF6A",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF6A47"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65387,
+    "pgn_hex": "0x0FF6B",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF6B27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65402,
+    "pgn_hex": "0x0FF7A",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF7A00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65403,
+    "pgn_hex": "0x0FF7B",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FF7B00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65454,
+    "pgn_hex": "0x0FFAE",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "18FFAE27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130886,
+    "pgn_hex": "0x1FF46",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "19FF4600"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130951,
+    "pgn_hex": "0x1FF87",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "19FF8727"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130983,
+    "pgn_hex": "0x1FFA7",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "19FFA717"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 56832,
+    "pgn_hex": "0x0DE00",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "1CDEEE17"
+    ],
+    "source_addresses": [
+      23
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65286,
+    "pgn_hex": "0x0FF06",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "1CFF0627"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65287,
+    "pgn_hex": "0x0FF07",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "1CFF0727"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65299,
+    "pgn_hex": "0x0FF13",
+    "name_ru": null,
+    "frames_full_log": 23468,
+    "share_pct": 0.07261510901100345,
+    "can_ids": [
+      "1CFF1327"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65284,
+    "pgn_hex": "0x0FF04",
+    "name_ru": null,
+    "frames_full_log": 23464,
+    "share_pct": 0.07260273213883521,
+    "can_ids": [
+      "0CFF0419"
+    ],
+    "source_addresses": [
+      25
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65443,
+    "pgn_hex": "0x0FFA3",
+    "name_ru": null,
+    "frames_full_log": 23457,
+    "share_pct": 0.0725810726125408,
+    "can_ids": [
+      "18FFA303"
+    ],
+    "source_addresses": [
+      3
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65218,
+    "pgn_hex": "0x0FEC2",
+    "name_ru": "ERC2 — электронный контроллер ретардера 2",
+    "frames_full_log": 23457,
+    "share_pct": 0.0725810726125408,
+    "can_ids": [
+      "1CFEC210"
+    ],
+    "source_addresses": [
+      16
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://d1.amobbs.com/bbs_upload782111/files_23/ourdev_515237.pdf#page=606",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65217,
+    "pgn_hex": "0x0FEC1",
+    "name_ru": "Пробег высокого разрешения",
+    "frames_full_log": 23455,
+    "share_pct": 0.07257488417645669,
+    "can_ids": [
+      "18FEC1EE"
+    ],
+    "source_addresses": [
+      238
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=16",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "917",
+    "fms_definition_pages": "16"
+  },
+  {
+    "pgn": 65478,
+    "pgn_hex": "0x0FFC6",
+    "name_ru": null,
+    "frames_full_log": 23421,
+    "share_pct": 0.07246968076302675,
+    "can_ids": [
+      "0CFFC630"
+    ],
+    "source_addresses": [
+      48
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65198,
+    "pgn_hex": "0x0FEAE",
+    "name_ru": "Давление воздуха в тормозных контурах",
+    "frames_full_log": 23421,
+    "share_pct": 0.07246968076302675,
+    "can_ids": [
+      "18FEAE30"
+    ],
+    "source_addresses": [
+      48
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=23",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "1087, 1088",
+    "fms_definition_pages": "23"
+  },
+  {
+    "pgn": 65465,
+    "pgn_hex": "0x0FFB9",
+    "name_ru": null,
+    "frames_full_log": 23421,
+    "share_pct": 0.07246968076302675,
+    "can_ids": [
+      "18FFB930"
+    ],
+    "source_addresses": [
+      48
+    ],
+    "definition_status": "proprietary_range",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 60416,
+    "pgn_hex": "0x0EC00",
+    "name_ru": "TP.CM — управление транспортным соединением",
+    "frames_full_log": 14080,
+    "share_pct": 0.043566590032168416,
+    "can_ids": [
+      "18ECFF00",
+      "18ECFF27",
+      "18ECFFEE"
+    ],
+    "source_addresses": [
+      0,
+      39,
+      238
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130984,
+    "pgn_hex": "0x1FFA8",
+    "name_ru": null,
+    "frames_full_log": 11769,
+    "share_pct": 0.03641585213697373,
+    "can_ids": [
+      "19FFA8E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130871,
+    "pgn_hex": "0x1FF37",
+    "name_ru": null,
+    "frames_full_log": 4705,
+    "share_pct": 0.014558295887880143,
+    "can_ids": [
+      "19FF37E6"
+    ],
+    "source_addresses": [
+      230
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 130947,
+    "pgn_hex": "0x1FF83",
+    "name_ru": null,
+    "frames_full_log": 4693,
+    "share_pct": 0.014521165271375454,
+    "can_ids": [
+      "19FF8347"
+    ],
+    "source_addresses": [
+      71
+    ],
+    "definition_status": "unidentified",
+    "source_url": null,
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65279,
+    "pgn_hex": "0x0FEFF",
+    "name_ru": "WFI — индикатор воды в топливе",
+    "frames_full_log": 2347,
+    "share_pct": 0.007262129744708756,
+    "can_ids": [
+      "18FEFF00"
+    ],
+    "source_addresses": [
+      0
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  },
+  {
+    "pgn": 65131,
+    "pgn_hex": "0x0FE6B",
+    "name_ru": "Моточасы на холостом ходу",
+    "frames_full_log": 2,
+    "share_pct": 6.188436084114832e-06,
+    "can_ids": [
+      "18FE6B27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "fms",
+    "source_url": "https://www.fms-standard.com/Bus/down_load/fms%20document_v_04_vers.13.10.2017.pdf#page=21",
+    "found_in_fms_overview": true,
+    "fms_scope": "truck_and_bus",
+    "fms_spns": "1625/1626",
+    "fms_definition_pages": "21"
+  },
+  {
+    "pgn": 59904,
+    "pgn_hex": "0x0EA00",
+    "name_ru": "Request — запрос PGN",
+    "frames_full_log": 1,
+    "share_pct": 3.094218042057416e-06,
+    "can_ids": [
+      "18EAEE27"
+    ],
+    "source_addresses": [
+      39
+    ],
+    "definition_status": "published_definition",
+    "source_url": "https://auelectronics.com/downloads/usermanual_simj1939_1e.pdf#page=22",
+    "found_in_fms_overview": false,
+    "fms_scope": null,
+    "fms_spns": null,
+    "fms_definition_pages": null
+  }
+]
